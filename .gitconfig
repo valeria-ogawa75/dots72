@@ -1,0 +1,6 @@
+[user]
+	name = Valeria Ogawa
+	email = eloninaulinina@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
